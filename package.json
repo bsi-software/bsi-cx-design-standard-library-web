@@ -1,6 +1,6 @@
 {
   "name": "@bsi-cx/design-standard-library-web",
-  "version": "1.6.0",
+  "version": "1.6.1-prerelease",
   "description": "Standard content element library for BSI CX.",
   "license": "MIT",
   "repository": {
