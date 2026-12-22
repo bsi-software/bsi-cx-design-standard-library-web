@@ -1,5 +1,7 @@
 @import "../../../styles/properties";
 
+$inputSelector: "input:not([type=checkbox], [type=radio], [type=submit], [type=reset])";
+
 .bsi-element-form-container-692qIu {
   padding-right: 0px;
   padding-left: 0px;
@@ -8,7 +10,7 @@
     margin-top: 0 !important;
   }
 
-  input:not([type=checkbox]):not([type=radio]),
+  #{$inputSelector},
   select,
   textarea,
   input.bsi-form-tel-input-element,
@@ -20,7 +22,7 @@
   .input-field-and-icon-container {
     margin-top: 0.5rem;
 
-    input:not([type=checkbox]):not([type=radio]) {
+    #{$inputSelector} {
       margin-top: 0 !important;
     }
   }
@@ -60,7 +62,7 @@
   &.bsi-corner-sharp {
 
     .card,
-    input:not([type=checkbox]):not([type=radio]),
+    #{$inputSelector},
     select,
     textarea {
       border-radius: 0;

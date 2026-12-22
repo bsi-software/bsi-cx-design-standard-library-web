@@ -7,6 +7,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
 ## [1.6.1] - Next
+* Remove margin above form submit buttons
 
 
 
